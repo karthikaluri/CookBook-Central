@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CookBook Central - Recipe Finder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>CookBook Central</h1>
+        <p class="tagline">Discover, Save, Savor: Your Recipe Adventure Starts Here</p>
+    </header>
+
+    <!-- Search Section -->
+    <section id="search">
+        <input type="text" id="searchInput" placeholder="Search recipes by name or ingredient...">
+        <button id="searchBtn">Search</button>
+    </section>
+
+    <!-- Filter Section -->
+    <section id="filters">
+        <select id="cuisine">
+            <option value="">All Cuisines</option>
+            <option value="indian">Indian</option>
+            <option value="italian">Italian</option>
+            <option value="mexican">Mexican</option>
+            <option value="chinese">Chinese</option>
+        </select>
+
+        <select id="diet">
+            <option value="">Any Diet</option>
+            <option value="vegetarian">Vegetarian</option>
+            <option value="vegan">Vegan</option>
+            <option value="keto">Keto</option>
+        </select>
+    </section>
+
+
+    <section id="recipes" class="recipe-grid">
+
+        <div class="recipe-card">
+            <img src="biryani.jpeg" alt="Recipe Image">
+            <h3>Sample Recipe</h3>
+            <p>Quick description of the recipe ingredients and taste...</p>
+            <button class="view-btn">View Recipe</button>
+        </div>
+        <div class="recipe-card">
+            <img src="pasta.png" alt="Recipe Image">
+            <h3>Italian Pasta</h3>
+            <p>Delicious pasta with rich tomato sauce and herbs...</p>
+            <button class="view-btn">View Recipe</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 CookBook Central | Designed for Food Lovers</p>
+    </footer>
+
+</body>
+</html>
